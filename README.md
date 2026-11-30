@@ -95,7 +95,7 @@ reading markets, drawing conclusions.
 learning that a good chart beats a good argument.
 
 $ uptime
-02:00  up since lecture,  load averages: supply, demand, coffee
+02:00  up since lecture,  load averages: supply, demand, attention
 ```
 
 <br/>
